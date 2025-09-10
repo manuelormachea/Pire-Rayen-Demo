@@ -20,6 +20,10 @@ body {
     Arial, sans-serif;
   color: var(--text);
   background: var(--bg);
+  background-image: url("https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1920");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
 .section-title {
@@ -42,12 +46,14 @@ body {
   margin-top: 72px;
 }
 
-.hero-video {
+.hero::before {
+  content: "";
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  background-image: url("https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1920");
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.9);
 }
 
 .hero-overlay {

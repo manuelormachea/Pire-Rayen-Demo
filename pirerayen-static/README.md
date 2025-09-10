@@ -1,4 +1,4 @@
-# Pire Rayen - Landing estática
+# Numia - Landing estática
 
 Estructura estática basada en el sitio de referencia `https://www.pirerayen.com.ar/`.
 
